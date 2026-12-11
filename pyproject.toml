@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dirt-town-mod-loader"
+version = "0.8.14"
+description = "Non-destructive mod manifest validator and co-op profile helper for Dirt Town"
+requires-python = ">=3.11"
+
+[project.scripts]
+dt-mods = "dt_loader.cli:main"

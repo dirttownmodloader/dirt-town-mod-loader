@@ -1,0 +1,11 @@
+[loader]
+steam_app_id = 5275590
+hotkey_menu = "Ctrl+F10"
+sandbox_lua = "5.4"
+auto_update_check = true
+allow_chainload_version_dll = true
+
+[hud]
+site_minimap_enabled = true
+compact_telemetry = false
+vehicle_seat_switch = true
